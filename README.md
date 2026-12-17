@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm D 👋
 
-<!--
-**dnawaraj84/dnawaraj84** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**CompTIA Security+ certified IT professional** moving from enterprise IT into **Security Operations**.
 
-Here are some ideas to get you started:
+5+ years supporting ~1,500 users across desktop, endpoint, identity, and security operations. Now building hands-on SOC skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 Looking for
+SOC Analyst · Security Analyst · Cybersecurity Analyst · Junior Security Operations Analyst
+
+## 🛠️ What I work with
+- **Identity & access:** Active Directory, Microsoft Entra ID, CyberArk
+- **Endpoint management:** Microsoft Intune, VMware Workspace ONE
+- **Endpoint security:** Microsoft Defender for Endpoint, SentinelOne
+- **ITSM & operations:** ServiceNow, incident management, vulnerability management
+
+## 🔍 Currently building skills in
+- SIEM and log analysis
+- EDR and threat detection
+- Incident response
+- Threat intelligence and security monitoring
+
+## 📫 Connect
+- LinkedIn: <[https://www.linkedin.com/in/nawaraj-dahal/)>
